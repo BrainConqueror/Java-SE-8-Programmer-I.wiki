@@ -102,3 +102,64 @@
 | 
 | 
 |}
+
+<br/>
+<br/>Основные пакеты в Java<br/>
+{| class="wikitable"
+! style="text-align: center;" | Пакет
+! style="text-align: center;" | Функции
+|-
+| java.applet
+| Создание апплетов
+|-
+| java.awt
+| Работа с графикой и создание GUI
+|-
+| java.awt.Color
+| Создание объектов управляющих цветом
+|-
+| java.beans
+| Разработка компонентов JavaBeans
+|-
+| java.io
+| Ввод-вывод
+|-
+| java.lang
+| Основные функции языка
+|-
+| java.math
+| Выполнение математических операций
+|-
+| java.net
+| Работа с сетевыми подключениями
+|-
+| java.rmi
+| Удаленный вызов метода
+|-
+| java.sql
+| Работа с SQL
+|-
+| java.text
+| Форматирование текста
+|-
+| java.util
+| Основные утилиты
+|-
+| java.util.jar
+| Чтение и запись JAR
+|-
+| java.util.regex
+| Сопоставление последовательности с регулярным выражением
+|-
+| java.util.zip
+| Чтение и запись ZIP и Gzip
+|-
+| javax.crypto
+| Криптографические операции
+|-
+| javax.swing
+| Создание интерфейса на основе java.awt
+|-
+| javax.xml.parsers
+| Работа с XML
+|}
